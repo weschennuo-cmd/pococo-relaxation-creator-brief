@@ -176,3 +176,7 @@
   .science-content .metrics>div{grid-template-columns:99px minmax(0,1fr);gap:8px}
   .science-content .metrics strong{font-size:1.3rem}
 }
+/* Enlarged usage guide video: preserve the full original frame. */
+.usage-guide .wrap{grid-template-columns:minmax(0,1fr) minmax(380px,44%);gap:34px}
+.usage-video{width:100%;aspect-ratio:16/9}
+@media(max-width:700px){.usage-guide .wrap{grid-template-columns:1fr}.usage-video{grid-column:1;grid-row:auto;width:100%;aspect-ratio:16/9;max-height:none}}
