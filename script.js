@@ -52,5 +52,5 @@
   section.id = 'usage-guide';
   section.className = 'usage-guide light';
   section.innerHTML = `<div class="wrap"><div class="section-heading"><p class="eyebrow">USAGE GUIDE</p><h2>See how to set up the experience.</h2><p>Use this short walkthrough to understand the controls, projection angle and everyday operation before filming.</p></div><div class="usage-video"><iframe src="https://drive.google.com/file/d/10VVS49UMIG-LmQZUyPOF4DLOEDTSH7R_/preview" title="POCOCO usage guide video" allow="autoplay"></iframe></div><a class="text-link" href="https://drive.google.com/file/d/10VVS49UMIG-LmQZUyPOF4DLOEDTSH7R_/view?usp=sharing" target="_blank" rel="noopener">Open the usage guide in Google Drive</a></div>`;
-  filming.parentNode.insertBefore(section, filming);
+  filming.parentNode.appendChild(section);
 })();
