@@ -180,3 +180,9 @@
 .usage-guide .wrap{grid-template-columns:minmax(0,1fr) minmax(380px,44%);gap:34px}
 .usage-video{width:100%;aspect-ratio:16/9}
 @media(max-width:700px){.usage-guide .wrap{grid-template-columns:1fr}.usage-video{grid-column:1;grid-row:auto;width:100%;aspect-ratio:16/9;max-height:none}}
+
+
+/* Keep the explanation modules aligned beneath both video columns. */
+.projection-layout > .light-explain,
+.projection-layout > .disc-strip,
+.projection-layout > .creator-angles { grid-column: 1 / -1; }
